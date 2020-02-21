@@ -1,0 +1,1 @@
+* [Home](https://github.com/joshuajmeunier/mdc-homelab-doc/wiki)
