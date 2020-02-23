@@ -21,4 +21,4 @@
    1. Raspberry Pi 3 IoT Devices
 1. Server Setup
    1. [Initial Server Setup](https://github.com/joshuajmeunier/mdc-homelab-doc/wiki/Initial-Server-Setup)
-1. Network Setup
+1. [Network Setup](https://github.com/joshuajmeunier/mdc-homelab-doc/wiki/Network-Setup)
