@@ -10,7 +10,7 @@
       1. Backup Firewall
       1. Flight Tracking OTA
    1. Dell Optiplex 780 - Unused
-1. Network Gear
+1. [Network Gear](https://github.com/joshuajmeunier/mdc-homelab-doc/wiki/Network-Gear)
    1. TP-Link 24-port Switch
    1. HP 24-port Managed Switch
    1. ObiHai 200
