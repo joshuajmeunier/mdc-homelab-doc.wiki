@@ -1,7 +1,7 @@
 **Table of Contents:**
 1. [Home](https://github.com/joshuajmeunier/mdc-homelab-doc/wiki)
 1. PC Gear
-   1. [HP T620 Plus - Firewall](https://github.com/joshuajmeunier/mdc-homelab-doc/wiki/HP-T620-Plus-(Firewall))
+   1. [pfSense Firewall](https://github.com/joshuajmeunier/mdc-homelab-doc/wiki/HP-T620-Plus-(Firewall))
    1. [FreeNAS](https://github.com/joshuajmeunier/mdc-homelab-doc/wiki/FreeNAS)
    1. Proxmox
       1. Active Directory
