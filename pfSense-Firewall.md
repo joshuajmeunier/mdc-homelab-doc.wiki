@@ -1,4 +1,4 @@
-#HP T620 Plus Firewall
+# HP T620 Plus Firewall
 HP T620 Plus is running pfSense 2.4.4 r6.
 
 ### Why pfSense?
