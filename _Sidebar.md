@@ -6,7 +6,7 @@
    1. Proxmox
       1. Active Directory
       1. Web Server
-      1. Backup Firewall
+      1. OPNsense Firewall (Test)
       1. Flight Tracking OTA
 1. [Network Gear](https://github.com/joshuajmeunier/mdc-homelab-doc/wiki/Network-Gear)
    1. TP-Link 24-port Switch
