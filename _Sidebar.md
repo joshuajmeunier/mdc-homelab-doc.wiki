@@ -3,9 +3,10 @@
 1. PC Gear
    1. [pfSense Firewall](https://github.com/joshuajmeunier/mdc-homelab-doc/wiki/pfSense-Firewall)
    1. [FreeNAS](https://github.com/joshuajmeunier/mdc-homelab-doc/wiki/FreeNAS)
-   1. Proxmox
+   1. Proxmox (Clustered)
       1. Active Directory
       1. Web Server
+      1. VDI (Remote Access)
       1. OPNsense Firewall (Test)
       1. Flight Tracking OTA
 1. [Network Gear](https://github.com/joshuajmeunier/mdc-homelab-doc/wiki/Network-Gear)
